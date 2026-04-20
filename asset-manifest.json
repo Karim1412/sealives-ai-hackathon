@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sealives-ai-hackathon/static/css/main.d85db99b.css",
+    "main.js": "/sealives-ai-hackathon/static/js/main.cdaf92ea.js",
+    "index.html": "/sealives-ai-hackathon/index.html",
+    "main.d85db99b.css.map": "/sealives-ai-hackathon/static/css/main.d85db99b.css.map",
+    "main.cdaf92ea.js.map": "/sealives-ai-hackathon/static/js/main.cdaf92ea.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d85db99b.css",
+    "static/js/main.cdaf92ea.js"
+  ]
+}
